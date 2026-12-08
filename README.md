@@ -4,7 +4,7 @@
 
 ## Reflection<br>
 
-In this course, I learned the main steps involved in building a machine learning project. I learned how to prepare data, divide it into training and testing sets, train different models, and evaluate their results. The projects helped me understand classification, Support Vector Machines, Decision Trees, dimensionality reduction, artificial neural networks, and natural language processing.<br>
+As part of my PhD program, I completed the course Applied AI Solutions for Business and Technology. Through this course, I learned the main steps involved in building a machine learning project. I learned how to prepare data, divide it into training and testing sets, train different models, and evaluate their results. The projects helped me understand classification, Support Vector Machines, Decision Trees, dimensionality reduction, artificial neural networks, and natural language processing.<br>
 
 I developed skills in data preprocessing, feature scaling, model training, hyperparameter tuning, and data visualization. I also learned that accuracy alone may not fully explain a model’s performance. Measures such as precision, recall, F1-score, and the confusion matrix can provide more information about the model’s results. The assignments also showed me that the quality of the data can directly affect the quality of the predictions.<br>
 
